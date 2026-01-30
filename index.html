@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI勘定科目判定 - Smart Account Classifier</title>
+    <meta name="description" content="経費の内容を入力するだけで、簿記1級〜3級・確定申告に対応した正しい勘定科目を判定します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Placeholder for icons if needed, or I'll use SVGs -->
+</head>
+
+<body>
+    <div class="background-glob"></div>
+    <div class="background-grid"></div>
+
+    <header>
+        <div class="logo">
+            <span class="icon">⚖️</span>
+            <span class="text">Accountant AI</span>
+        </div>
+        <p class="subtitle">簿記・確定申告対応 勘定科目検索ツール</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h1 class="hero-title">
+                経費の<span class="highlight">勘定科目</span>を、<br>
+                一瞬で最適化。
+            </h1>
+            <p class="hero-desc">「カフェ代」「ガソリン代」などを入力してください。<br>簿記基準や税務申告に基づいた最適な科目を提案します。</p>
+
+            <div class="search-box-container">
+                <input type="text" id="searchInput" placeholder="例：取引先とのランチ、ガソリン代、コピー用紙..." autocomplete="off">
+                <button id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <div id="suggestions" class="suggestions-box"></div>
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+            <!-- Results will be injected here -->
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card">
+                <h3><i class="fas fa-book-open" style="color:var(--primary); margin-right:8px;"></i> 簿記1級〜3級対応</h3>
+                <p>商業簿記から工業簿記まで、幅広い試験範囲と実務基準をカバーしています。</p>
+            </div>
+            <div class="feature-card">
+                <h3><i class="fas fa-file-invoice-dollar" style="color:var(--accent); margin-right:8px;"></i> 確定申告サポート
+                </h3>
+                <p>個人事業主やフリーランスの青色申告・白色申告に必要な経費区分を網羅。</p>
+            </div>
+            <div class="feature-card">
+                <h3><i class="fas fa-lightbulb" style="color:var(--highlight); margin-right:8px;"></i> 仕訳例付き</h3>
+                <p>単なる科目だけでなく、具体的な借方・貸方の仕訳パターンも表示します。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p style="margin-bottom: 0.5rem;">勘定科目の責任は一切こちらでは請け負いません。正しくは自己で調べて記帳をお願いします。勘定科目はあくまで参考にして頂けると幸いです。</p>
+        <p>© 2024 Smart Account Classifier. Powered by Advanced Logic.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
